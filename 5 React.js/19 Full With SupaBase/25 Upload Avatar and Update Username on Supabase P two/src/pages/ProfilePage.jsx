@@ -79,7 +79,7 @@ const handleSubmit = async (e) => {
         .toString(36)
         .substring(2)}`;
 
-      const filePath = `${fileName}.${fileExt}`;
+      const filePath = ${fileName}.${fileExt};
 
       const { error: uploadError } = await supabase.storage
         .from("avatars")

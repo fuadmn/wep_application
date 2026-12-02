@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #18221f;
+  background: #f5f4f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+
+.brand-mark { display: inline-flex; align-items: center; gap: 9px; color: #18221f; }
+.brand-icon { display: grid; width: 31px; height: 31px; place-items: center; border-radius: 50%; background: #e85636; color: white; font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; line-height: 1; }
+.brand-icon-light { background: white; color: #e85636; }
+.nav-link { font-size: 12px; font-weight: 600; color: #727b76; transition: color .2s; }
+.nav-link:hover { color: #18221f; }
+.icon-button { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 50%; color: #18221f; transition: background .2s, color .2s; }
+.icon-button:hover { background: #eae9e3; color: #e85636; }
+.eyebrow { color: #727b76; font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.live-dot { display: inline-block; width: 7px; height: 7px; margin-right: 5px; border-radius: 9999px; background: #e85636; vertical-align: 1px; }
+.page-shell { width: min(100% - 2.5rem, 80rem); margin-inline: auto; }
+.form-label { display: block; color: #343c38; font-size: 11px; font-weight: 600; }
+.form-input { display: block; width: 100%; margin-top: 7px; border: 1px solid #e4e3de; border-radius: 7px; background: white; padding: 11px 12px; color: #18221f; font-size: 13px; font-weight: 400; outline: none; transition: border-color .2s, box-shadow .2s; }
+.form-input::placeholder { color: #a4aaa6; }
+.form-input:focus { border-color: #18221f; box-shadow: 0 0 0 3px rgb(24 34 31 / 8%); }
+.article-copy { color: #535c57; font-size: 15px; line-height: 1.9; }
+.article-copy p { margin: 0 0 1.35rem; }
+.article-copy .article-lead { color: #18221f; font-family: 'Playfair Display', serif; font-size: 21px; line-height: 1.6; }
+.article-copy h2 { margin: 2rem 0 .75rem; color: #18221f; font-family: 'Playfair Display', serif; font-size: 27px; line-height: 1.25; }
+.article-copy blockquote { margin: 2rem 0; border-left: 2px solid #e85636; padding-left: 1.2rem; color: #18221f; font-family: 'Playfair Display', serif; font-size: 23px; line-height: 1.5; }
+
+@media (max-width: 639px) {
+  .page-shell { width: min(100% - 2.5rem, 80rem); }
+}
