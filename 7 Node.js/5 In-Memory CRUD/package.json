@@ -1,0 +1,16 @@
+{
+  "name": "node.js",
+  "version": "1.0.0",
+  "description": "node.js for beginners",
+  "license": "ISC",
+  "author": "fuad",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.5"
+  }
+}
