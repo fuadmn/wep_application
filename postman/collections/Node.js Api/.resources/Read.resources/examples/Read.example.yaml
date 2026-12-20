@@ -1,0 +1,46 @@
+$kind: http-example
+request:
+  url: http://localhost:3000
+  method: GET
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "219"
+    ETag: W/"db-/21NtPjhg6GUTJA+UgPzyOGZOf0"
+    Date: Sun, 20 Dec 2026 14:01:03 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=65
+  body:
+    type: json
+    content: |-
+      [
+        {
+          "id": 1,
+          "title": "Financial Accounts",
+          "author": 2000
+        },
+        {
+          "id": 2,
+          "title": "css",
+          "author": 1995
+        },
+        {
+          "id": 3,
+          "title": "Node.js",
+          "author": 2009
+        },
+        {
+          "id": 4,
+          "title": "Tailwind.css",
+          "author": 2018
+        },
+        {
+          "id": 5,
+          "title": "React.js",
+          "author": 2015
+        }
+      ]
+order: 1000

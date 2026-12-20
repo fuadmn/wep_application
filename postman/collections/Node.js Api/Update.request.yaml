@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:3000/books/2\1
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"css\",\r
+
+    \    \"author\": 2980\r
+
+    }"
+order: 4000
