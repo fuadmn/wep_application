@@ -1,11 +1,13 @@
 const User = require('../models/User')
 
+// Read User All
+
 exports.getUsers = async (req, res) => {
     const users = await User.find();
  res.json(users)
 }
 
-// Read User All And One User
+// Read One User
 
 exports.getUserInfo = async (req, res) => {
     

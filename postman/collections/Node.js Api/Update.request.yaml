@@ -1,13 +1,17 @@
 $kind: http-request
-url: http://localhost:3000/books/2\1
+url: http://localhost:5000/books/update/6b29a08f58634edf365bb41c
 method: PUT
 body:
   type: json
   content: "{\r
 
-    \    \"title\": \"css\",\r
+    \    \"title\": \"ccc\",\r
 
-    \    \"author\": 2980\r
+    \    \"author\": \"us\",\r
+
+    \    \"publishedYear\": 1999,\r
+
+    \    \"genre\": \"ceo\"\r
 
     }"
 order: 4000

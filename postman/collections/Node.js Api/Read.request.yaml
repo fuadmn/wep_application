@@ -1,5 +1,7 @@
 $kind: http-request
-url: ""
+url: http://localhost:5000/books/
 method: GET
-examples: .resources/Read.resources/examples
+body:
+  type: json
+  content: ""
 order: 1000

@@ -1,4 +1,17 @@
 $kind: http-request
-url: http://localhost:3000/books
+url: http://localhost:5000/books/create
 method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"php\",\r
+
+    \    \"author\": \"usa\",\r
+
+    \    \"publishedYear\": 2000,\r
+
+    \    \"genre\": \"ceo\"\r
+
+    }"
 order: 3000

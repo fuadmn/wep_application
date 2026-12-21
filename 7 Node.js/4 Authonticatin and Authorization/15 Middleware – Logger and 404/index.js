@@ -2,6 +2,9 @@ import express from 'express';
 import userRoutes from './routes/users.js';
 import postRoutes from './routes/post.js';
 import dotenv from 'dotenv' 
+import { logger } from './middlewares/logger.js';
+import { notFound } from './middlewares/notfound.js';
+
 
 dotenv.config();
 import cors from 'cors';
@@ -39,7 +42,10 @@ app.use(morgan('short'))
 
 // Routes
 
-// router middlewere
+// custom middleware
+app.use(logger)
+
+// router middleware
 
 // diiwan galin routes
 app.use('/users', userRoutes);
@@ -49,6 +55,9 @@ app.use('/post', postRoutes);
 app.get('/', (req, res) => {   // req markuu  userka soodirsadey //res waxad uu userka celiyey
     res.json(users)
 })
+
+// last route-level middleware
+app.use(notFound)
 
 // connect to mongodb
 

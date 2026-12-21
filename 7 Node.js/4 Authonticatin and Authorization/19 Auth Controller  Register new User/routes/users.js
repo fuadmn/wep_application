@@ -1,8 +1,6 @@
-
-const express = require('express');
+import express from 'express';
 const router = express.Router();
-
-const { getUsers, getUserInfo, createUser, updateUser, deleteUser } = require('../controllers/users') 
+import { getUsers, getUserInfo, createUser, updateUser, deleteUser, register } from '../controllers/users.js' 
 
 router.get('/', getUsers);
 router.get('/:id', getUserInfo)
@@ -10,5 +8,9 @@ router.post('/create', createUser)
 router.put('/update/:id', updateUser)
 router.delete('/delete/:id', deleteUser)
 
+// real crud operations
+
+router.post('/register', register)
+
 // export the router
-module.exports = router
+export default router;

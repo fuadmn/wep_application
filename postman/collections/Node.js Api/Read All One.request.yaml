@@ -1,4 +1,17 @@
 $kind: http-request
-url: http://localhost:3000/books/2
+url: http://localhost:5000/users/register
 method: GET
+body:
+  type: json
+  content: "\r
+
+    {\r
+
+    \  \"name\": \"Ali\",\r
+
+    \  \"name\": \"aligmail.com\",\r
+
+    \  \"name\": \"12345\"\r
+
+    }    \r\n"
 order: 2000

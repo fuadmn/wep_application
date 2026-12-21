@@ -1,14 +1,13 @@
+import User from '../models/User.js'
 
-const User = require('../models/User')
-
-exports.getUsers = async (req, res) => {
+export const getUsers = async (req, res) => {
     const users = await User.find();
  res.json(users)
 }
 
 // Read User All And One User
 
-exports.getUserInfo = async (req, res) => {
+export const getUserInfo = async (req, res) => {
     
     console.log("req.params,id", req.params.id)
 
@@ -22,7 +21,7 @@ exports.getUserInfo = async (req, res) => {
 
 // Create User
 
-exports.createUser = async (req, res) => {
+export const createUser = async (req, res) => {
     console.log("res.body", req.body);
 
     const user = new User(req.body);
@@ -35,7 +34,7 @@ exports.createUser = async (req, res) => {
 
 // Update User
 
-exports.updateUser = async (req, res) => {
+export const updateUser = async (req, res) => {
     
     const { id } = req.params;
 
@@ -54,7 +53,7 @@ exports.updateUser = async (req, res) => {
 
 // Delete User
 
-exports.deleteUser = async (req, res) => {
+export const deleteUser = async (req, res) => {
 
     const { id } = req.params;
 
@@ -69,5 +68,30 @@ exports.deleteUser = async (req, res) => {
         
     } catch (error) {
         req.status(500).send('Server error')
+    }
+}
+
+// REGISTER NEW USER
+
+export const register = async (req, res, next) => {
+
+    let { name, password, email } = req.body;
+
+    try {
+        email = email.toLowerCase();
+        const exists = await User.findOne({ email });
+        
+        if (exists) return res.status(400).json({ message: 'Email already in use'})
+             
+            const user = await User.create({  name, password, email });
+
+            const token = generateToken(user._id)      
+
+            res.status(201).json({ token })
+
+    } catch (err) {
+        console.log("error", err);
+        
+        next(err)
     }
 }
