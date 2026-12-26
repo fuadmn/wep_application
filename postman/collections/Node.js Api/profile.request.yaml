@@ -1,0 +1,8 @@
+$kind: http-request
+url: http://localhost:5000/auth/profile
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_19po}}"
+order: 8000

@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://localhost:5000/auth/register
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"Fuad\",\r
+
+    \  \"email\": \"fuadgmail.com\",\r
+
+    \  \"password\": \"12345\",\r
+
+    \  \"role\": \"admin\"\r
+
+    }    \r\n"
+order: 11000

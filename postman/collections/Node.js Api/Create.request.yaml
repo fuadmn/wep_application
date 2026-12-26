@@ -1,17 +1,15 @@
 $kind: http-request
-url: http://localhost:5000/books/create
+url: http://localhost:5000/auth/register
 method: POST
 body:
   type: json
   content: "{\r
 
-    \    \"title\": \"php\",\r
+    \    \"name\": \"Ali\",\r
 
-    \    \"author\": \"usa\",\r
+    \    \"email\": \"ali@gmail.com\",\r
 
-    \    \"publishedYear\": 2000,\r
-
-    \    \"genre\": \"ceo\"\r
+    \    \"password\": \"12345\"\r
 
     }"
 order: 3000
