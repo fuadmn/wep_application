@@ -1,15 +1,15 @@
 $kind: http-request
-url: http://localhost:5000/auth/register
+url: http://localhost:5000/create
 method: POST
 body:
   type: json
   content: "{\r
 
-    \    \"name\": \"Ali\",\r
+    \    \"name\": \"Xasan\", \r
 
     \    \"email\": \"ali@gmail.com\",\r
 
-    \    \"password\": \"12345\"\r
+    \    \"password\": 12345\r
 
-    }"
-order: 3000
+    }\r\n"
+order: 1367

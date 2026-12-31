@@ -1,5 +1,5 @@
 $kind: http-request
-url: http://localhost:5000/books/
+url: http://localhost:5000/auth/
 method: GET
 body:
   type: json

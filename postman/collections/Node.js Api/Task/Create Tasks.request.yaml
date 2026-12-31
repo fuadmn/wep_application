@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:5000/tasks/
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"Write a jounal\"\r
+
+    }"
+order: 1000

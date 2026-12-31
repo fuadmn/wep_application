@@ -1,6 +1,15 @@
 $kind: http-request
 url: http://localhost:5000/auth/profile
 method: GET
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"fuadgmail.com\",\r
+
+    \    \"password\": \"123456\"\r
+
+    }\r\n"
 auth:
   type: bearer
   credentials:

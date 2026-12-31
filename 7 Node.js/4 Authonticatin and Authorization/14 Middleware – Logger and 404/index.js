@@ -52,7 +52,7 @@ app.use('/users', userRoutes);
 app.use('/post', postRoutes);
 
 
-app.get('/', (req, res) => {   // req markuu  userka soodirsadey //res waxad uu userka celiyey
+app.get('/', (req, res) => {  
     res.json(users)
 })
 // last router-level middleware

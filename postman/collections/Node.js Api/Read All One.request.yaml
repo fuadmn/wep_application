@@ -1,15 +1,7 @@
 $kind: http-request
-url: http://localhost:5000/usersdd
+url: http://localhost:5000/auth/register
 method: GET
 body:
   type: json
-  content: "{\r
-
-    \  \"name\": \"Ali\",\r
-
-    \  \"email\": \"aligmail.com\",\r
-
-    \  \"password\": \"12345\"\r
-
-    }    \r\n"
+  content: ""
 order: 2000

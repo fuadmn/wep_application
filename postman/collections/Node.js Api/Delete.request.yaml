@@ -1,4 +1,4 @@
 $kind: http-request
-url: http://localhost:5000/books/delete/6b298eb0a909c0a97a2e2c41
+url: http://localhost:5000/auth/6b311b55a11bd8cc5bd86562
 method: DELETE
 order: 5000

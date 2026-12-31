@@ -1,4 +1,8 @@
 $kind: http-request
 url: http://localhost:5000/admin/dashboard
 method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0159}}"
 order: 1000

@@ -1,6 +1,5 @@
 import express from 'express';
 import userRoutes from './routes/users.js';
-import postRoutes from './routes/post.js';
 import authRoute from './routes/auth.js'
 import adminRoutes from './routes/admin.js'
 
@@ -53,7 +52,6 @@ app.use(logger);
 
 // diiwan galin routes
 app.use('/users', userRoutes);
-app.use('/post', postRoutes);
 app.use('/auth', authRoute);
 app.use('/admin', adminRoutes);
 
