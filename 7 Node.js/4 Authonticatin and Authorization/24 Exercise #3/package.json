@@ -1,7 +1,7 @@
 {
   "name": "node.js",
   "version": "1.0.0",
-  "description": "node.js for beginners",
+  "description": "node.js",
   "license": "ISC",
   "author": "fuad",
   "main": "index.js",

@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:5000/upload/profile-picture
+method: POST
+body:
+  type: formdata
+  content:
+    - type: file
+      key: file
+      src:
+        - /C:/Users/HP/Pictures/Screenshots/18a.png
+      description: ""
+      disabled: false
+order: 2000

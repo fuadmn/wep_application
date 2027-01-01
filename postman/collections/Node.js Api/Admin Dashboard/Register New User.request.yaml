@@ -5,19 +5,11 @@ body:
   type: json
   content: "{\r
 
-    \    \"title\": \"Ceo\",\r
+    \    \"name\": \"Xasan\", \r
 
-    \    \"author\": \"Fanincail Account\",\r
+    \    \"email\": \"ali@gmail.com\",\r
 
-    \    \"publishedYear\": 2026,\r
+    \    \"password\": 12345\r
 
-    \    \"genre\": \"program\",\r
-
-    \    \"email\": \"Fuad@gmail.com\",\r
-
-    \    \"password\": 123456\r
-
-    }\r
-
-    \r\n"
+    }\r\n"
 order: 2000

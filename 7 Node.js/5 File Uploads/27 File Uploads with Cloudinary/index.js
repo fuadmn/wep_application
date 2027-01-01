@@ -3,6 +3,7 @@ import userRoutes from './routes/users.js';
 import postRoutes from './routes/post.js';
 import authRoute from './routes/auth.js'
 import adminRoutes from './routes/admin.js'
+import uploadRoutes from './routes/upload.js'
 
 import dotenv from 'dotenv'
 import { logger } from './middlewares/logger.js';
@@ -56,6 +57,7 @@ app.use('/users', userRoutes);
 app.use('/post', postRoutes);
 app.use('/auth', authRoute);
 app.use('/admin', adminRoutes);
+app.use('/upload', uploadRoutes);
 
 
 app.get('/', (req, res) => {   // req markuu  userka soodirsadey //res waxad uu userka celiyey
